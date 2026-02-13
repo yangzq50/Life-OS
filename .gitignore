@@ -1,0 +1,18 @@
+# General
+.DS_Store
+thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Editors
+.vscode/
+.idea/
+
+# OS specific
+.obsidian/
